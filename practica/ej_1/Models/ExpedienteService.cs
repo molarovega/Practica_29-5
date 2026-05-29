@@ -24,7 +24,13 @@ namespace ej_1.Models
 
         public void RegistrarExpediente(string nombre, string dni, double monto)
         {
-
+            for (int i=0; i < contador; i++) 
+            {
+                nombres[i] = nombre;
+                DNIs[i] = dni;
+                montos[i] = monto;
+                contador++;
+            }
         }
         public double CalcularTotal()
         {
